@@ -1,0 +1,47 @@
+{
+  "id": "suite-licence-and-seat-review",
+  "name": "Suite licence and seat review",
+  "kind": "workflow-template",
+  "version": "0.1.0",
+  "summary": "Before your office suite renews, or once a quarter, the office or IT manager gets seats bought set against licences assigned and accounts in use, from the admin console's exports: licences on people who have left, accounts not signed in, and plans that differ from your role list, each with its yearly cost.",
+  "directory": "https://fullypowered.ai/workflows/suite-licence-and-seat-review/",
+  "primary_function": "functions/procurement-and-suppliers",
+  "functions": [
+    "functions/procurement-and-suppliers",
+    "functions/it-and-systems"
+  ],
+  "industries": [
+    "industries/professional-services",
+    "industries/marketing-and-advertising",
+    "industries/nonprofits"
+  ],
+  "situations": [
+    "situations/established-businesses",
+    "situations/growth-and-scaling"
+  ],
+  "related": [
+    "software-subscription-and-vendor-spend-review",
+    "user-access-review",
+    "vendor-renewal-review"
+  ],
+  "evidence": {
+    "written_by": "FullyPowered AI",
+    "source_and_rights_reviewed": true,
+    "editorially_reviewed": "2026-12-02",
+    "package_format_valid": true,
+    "tested_environments": [],
+    "tried_on_example": [
+      {
+        "product": "Claude",
+        "date": "2026-12-02",
+        "record": "public/trial.md"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "kind": "own",
+      "title": "FullyPowered AI's own account of reviewing an office suite's licences before renewal from the admin console's user and licence export and licence summary, the people list and the company's role list: seats bought against assigned, licences on people who have left, suspended and inactive licensed accounts, plans compared only with the role list, yearly cost as priced, a stop on any header that does not match, and the rule that nothing is removed, suspended or changed."
+    }
+  ]
+}

@@ -36,6 +36,14 @@
       "directory": "https://fullypowered.ai/workflows/software-subscription-and-vendor-spend-review/"
     },
     {
+      "id": "suite-licence-and-seat-review",
+      "name": "Suite licence and seat review",
+      "version": "0.1.0",
+      "summary": "Before your office suite renews, or once a quarter, the office or IT manager gets seats bought set against licences assigned and accounts in use, from the admin console's exports: licences on people who have left, accounts not signed in, and plans that differ from your role list, each with its yearly cost.",
+      "path": "suite-licence-and-seat-review/",
+      "directory": "https://fullypowered.ai/workflows/suite-licence-and-seat-review/"
+    },
+    {
       "id": "supplier-issue-notice",
       "name": "Supplier issue notice",
       "version": "0.1.0",
